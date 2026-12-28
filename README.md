@@ -70,6 +70,16 @@
 
 Windows 10 version 1703 or later, or Windows 11, 64-bit.
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=abdullah-al-faahim%2FQuickView-Windows&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=abdullah-al-faahim/QuickView-Windows&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=abdullah-al-faahim/QuickView-Windows&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=abdullah-al-faahim/QuickView-Windows&type=date&legend=top-left" />
+ </picture>
+</a>
+
 ## Uninstall
 
 Untick **Start with Windows** in the tray menu, choose **Exit**, and delete `QuickView.exe`. If you used the ZIP, run `uninstall.ps1` instead.
